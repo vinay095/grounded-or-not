@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Fully supported — replacement filter returns",
+    "demo": true,
+    "reference": "Unopened replacement filters may be returned within 21 days of delivery.\n\nRefunds go back to the original payment method.",
+    "answer": "You can send back unopened replacement filters within 21 days of receiving them. Refunds go back to the original payment method.",
+    "expected": [
+      {"claim": "You can send back unopened replacement filters within 21 days of receiving them.", "verdict": "supported"},
+      {"claim": "Refunds go back to the original payment method.", "verdict": "supported"}
+    ]
+  },
+  {
+    "name": "Unsupported — pickup benefits",
+    "demo": true,
+    "reference": "Orders are held at the pickup counter for five calendar days. Bring your order confirmation to collect your purchase.",
+    "answer": "Pickup customers earn bonus loyalty points. The store offers free gift wrapping.",
+    "expected": [
+      {"claim": "Pickup customers earn bonus loyalty points.", "verdict": "unsupported"},
+      {"claim": "The store offers free gift wrapping.", "verdict": "unsupported"}
+    ]
+  },
+  {
+    "name": "Mixed — workshop tickets",
+    "demo": true,
+    "reference": "Workshop tickets can be transferred to another attendee.",
+    "answer": "Workshop tickets can be transferred to another attendee, and parking is included.",
+    "expected": [
+      {"claim": "Workshop tickets can be transferred to another attendee.", "verdict": "supported"},
+      {"claim": "Parking is included.", "verdict": "unsupported"}
+    ]
+  },
+  {
+    "name": "Changed deadline — exchange requests",
+    "demo": false,
+    "reference": "The exchange request deadline is 10 calendar days after delivery. Requests submitted later are rejected.",
+    "answer": "The exchange request deadline is 20 calendar days after delivery.",
+    "expected": [
+      {"claim": "The exchange request deadline is 20 calendar days after delivery.", "verdict": "contradicted"}
+    ]
+  },
+  {
+    "name": "Negation — prepaid labels",
+    "demo": false,
+    "reference": "The store does not provide prepaid labels for international returns.",
+    "answer": "The store provides prepaid labels for international returns.",
+    "expected": [
+      {"claim": "The store provides prepaid labels for international returns.", "verdict": "contradicted"}
+    ]
+  },
+  {
+    "name": "Preserved condition — rescheduling",
+    "demo": false,
+    "reference": "If a class is cancelled by the studio, students can reschedule at no charge.",
+    "answer": "If a class is cancelled by the studio, students can reschedule at no charge.",
+    "expected": [
+      {"claim": "If a class is cancelled by the studio, students can reschedule at no charge.", "verdict": "supported"}
+    ]
+  },
+  {
+    "name": "Dropped conditions — free shipping",
+    "demo": false,
+    "reference": "Premium members receive free shipping on orders over $100.",
+    "answer": "All customers receive free shipping.",
+    "expected": [
+      {"claim": "All customers receive free shipping.", "verdict": "unsupported"}
+    ]
+  },
+  {
+    "name": "Unrelated claim — refurbished radios",
+    "demo": false,
+    "reference": "Refurbished radios have a six-month warranty.",
+    "answer": "The shop accepts foreign currency.",
+    "expected": [
+      {"claim": "The shop accepts foreign currency.", "verdict": "unsupported"}
+    ]
+  },
+  {
+    "name": "Unrelated claim — express delivery",
+    "demo": false,
+    "reference": "Orders can be cancelled before dispatch.",
+    "answer": "Express delivery is free.",
+    "expected": [
+      {"claim": "Express delivery is free.", "verdict": "unsupported"}
+    ]
+  },
+  {
+    "name": "Empty answer",
+    "demo": false,
+    "reference": "Memberships renew monthly.",
+    "answer": "  ",
+    "expected": []
+  },
+  {
+    "name": "Empty reference",
+    "demo": false,
+    "reference": "",
+    "answer": "Memberships renew monthly.",
+    "expected": [
+      {"claim": "Memberships renew monthly.", "verdict": "unsupported"}
+    ]
+  }
+]
